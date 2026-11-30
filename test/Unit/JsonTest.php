@@ -128,7 +128,7 @@ class JsonTest extends TestCase
         $this->assertEquals(
             '{"body":"\ufffd","identity":null}',
             Horde_Serialize::serialize(
-                (object)['body' => "\xFC", 'identity' => null],
+                (object) ['body' => "\xFC", 'identity' => null],
                 Horde_Serialize::JSON,
                 'UTF-8'
             )

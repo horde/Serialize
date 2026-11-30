@@ -59,7 +59,7 @@ autoload-dev:
   psr-4:
     Horde\Serialize\Test\: test/
 vendor: horde
-keywords: null
+keywords: []
 ci-platform:
   '8.0':
     - php: ^7.4 || ^8
