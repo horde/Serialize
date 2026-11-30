@@ -183,7 +183,7 @@ class Horde_Serialize
                 //                         (default: 30)
             case self::BZIP:
                 $data = bzcompress($data, $params['level'] ?? 3, $params['workfactor'] ?? 30);
-                if (is_integer($data)) {
+                if (is_int($data)) {
                     $data = false;
                 }
                 break;
